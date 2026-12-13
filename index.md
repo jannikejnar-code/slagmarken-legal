@@ -10,4 +10,5 @@ Contact: slagmarken.games@gmail.com
 
 # Funny Drunk
 
+- [Support](funny-drunk-support)
 - [Privacy Policy](funny-drunk-privacy)
