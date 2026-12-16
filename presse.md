@@ -16,20 +16,26 @@ Every Ejnar Games title follows the same promise: **free to try, no ads, no subs
 
 ## The story
 
-One day, as a bored 13-year-old, Jannik invented a strategy game using an ordinary deck of cards, with the pattern of the living-room carpet as the game board. The ten of spades was a knight, the three of clubs a pikeman. The first real prototype came in 2007-08. Thirty years after that first game on the carpet, it has become Slagmarken: Hidden Ranks, followed in November 2026 by Cowboy Duel and Funny Drunk.
+As a bored teenager in the early 90s, Jannik invented a strategy game using an ordinary deck of cards, with the pattern of the living-room carpet as the game board. The ten of spades was a knight, the three of clubs a pikeman. The first real prototype came in 2007-08. Thirty years after that first game on the carpet, it has become Slagmarken: Hidden Ranks, followed in November 2026 by Cowboy Duel and Funny Drunk.
 
-## From idea to release
+## From idea to release – Slagmarken in 10 steps
 
-1. **Age 13:** A bored Jannik invents a strategy game with a deck of cards on the living-room carpet.
-2. **2007-08:** The first real prototype of the game that becomes Slagmarken.
-3. **2026:** Ejnar Games is founded in Yding, Denmark, as a one-person studio alongside a full-time job.
-4. **Design and code:** Jannik designs, codes and tests every game himself, using AI tools as a development assistant.
-5. **Music:** Serina Elverløv composes the music for Slagmarken.
-6. **15 November 2026:** Slagmarken: Hidden Ranks launches on iPhone.
-7. **November 2026:** Cowboy Duel and Funny Drunk follow on iPhone and Android.
-8. **December 2026:** All three games are released worldwide in 38 languages.
-9. **Automation:** Builds and store texts are uploaded automatically to the App Store and Google Play when a change is approved.
-10. **28 December 2026:** Slagmarken launches on PC via Steam.
+1. **The idea:** As a teenager in the early 90s, Jannik only had an ordinary deck of cards: the ten of spades became a knight, the three of clubs a pikeman. The pattern of the living-room carpet became the battlefield.
+2. **From cards to board game:** Around 2005 work began on a real board game prototype. The first good prototype was ready in 2007-08.
+3. **Game design:** Original rules: secret setup, dice combat, two actions per turn and officers with rank abilities. Two armies (humans and orcs) with many different units.
+4. **Testing and balance:** Thousands of simulated battles to measure game length, winning strategies and stalemates. Testing with friends and family; the rank system was reworked after 8 non-gamers tried the game, and the tutorial was shortened.
+5. **Story campaigns:** Four campaigns: Thorin, Hidden Ranks, Arabell's journey from corporal to general, and the Orcs. New units ("reinforcements") and campaigns are released after launch.
+6. **The company:** Ejnar Games, a sole proprietorship with CVR and VAT registration, plus an international D-U-N-S number (took several weeks), required by Apple and Google.
+7. **Trademark and rights:** SLAGMARKEN HIDDEN RANKS filed and published as an EU trademark in October 2026. Artwork made with an AI image tool under Jannik's direction; the Arabell card and the supply wagon drawn by Jannik himself. Music composed by Jannik's wife under a signed licence.
+8. **Online ranked on its own server:** Matchmaking, chess clock (4 min + 3 sec per turn) and rankings. Anti-cheat: the server rolls the dice and keeps the armies hidden. Chat and player reporting; first live match between two iPhones on 27 October.
+9. **Release on iPhone and Android:** Apple approved the game on 5 November; released in the Nordics on 11 November and worldwide on iPhone and Android on 30 November, in more than 170 countries.
+10. **Steam and community:** PC version with controller support, launching on Steam on 28 December 2026. Discord, YouTube, Instagram and TikTok for the players.
+
+[Download the press sheet (PDF, Danish)](assets/presse/presseark-fra-ide-til-udgivelse.pdf)
+
+![Slagmarken on PC](assets/presse/pc.jpg)
+
+![Screenshot](assets/presse/skaerm-1.jpg) ![Screenshot](assets/presse/skaerm-2.jpg) ![Screenshot](assets/presse/skaerm-3.jpg)
 
 ## Facts
 
@@ -78,20 +84,22 @@ Alle spil følger samme løfte: **gratis at prøve, ingen reklamer, ingen abonne
 
 ## Historien
 
-En dag som 13-årig kedede Jannik sig, og så opfandt han et strategispil med et almindeligt spil kort og mønsteret i stuetæppet som spillebræt. Spar ti var ridder, klør tre var pikenér. Den første rigtige prototype kom i 2007-08. Tredive år efter det første spil på tæppet er det blevet til Slagmarken: Hidden Ranks, og i november 2026 er Cowboy Duel og Funny Drunk fulgt efter.
+Som teenager i starten af 90'erne kedede Jannik sig, og så opfandt han et strategispil med et almindeligt spil kort og mønsteret i stuetæppet som spillebræt. Spar ti var ridder, klør tre var pikenér. Den første rigtige prototype kom i 2007-08. Tredive år efter det første spil på tæppet er det blevet til Slagmarken: Hidden Ranks, og i november 2026 er Cowboy Duel og Funny Drunk fulgt efter.
 
-## Fra idé til udgivelse
+## Fra idé til udgivelse – Slagmarken i 10 punkter
 
-1. **13 år:** Jannik keder sig og opfinder et strategispil med et spil kort på stuetæppet.
-2. **2007-08:** Den første rigtige prototype på det, der bliver til Slagmarken.
-3. **2026:** Ejnar Games grundlægges i Yding som enkeltmandsstudie ved siden af et fuldtidsjob.
-4. **Design og kode:** Jannik designer, koder og tester alle spil selv, med AI-værktøjer som assistent.
-5. **Musik:** Serina Elverløv laver musikken til Slagmarken.
-6. **15. november 2026:** Slagmarken: Hidden Ranks udkommer på iPhone.
-7. **November 2026:** Cowboy Duel og Funny Drunk følger efter på iPhone og Android.
-8. **December 2026:** Alle tre spil udkommer i hele verden på 38 sprog.
-9. **Automatik:** Byg og butikstekster lægges automatisk op i App Store og Google Play, når en ændring godkendes.
-10. **28. december 2026:** Slagmarken udkommer på pc via Steam.
+1. **Idéen opstår:** Som teenager i starten af 90'erne havde Jannik kun almindelige spillekort: spar 10 blev en ridder, klør 3 en pikenér. Tæppets mønster i stuen blev slagmarken.
+2. **Fra kort til brætspil:** Omkring 2005 begyndte arbejdet på en rigtig brætspilsprototype. Den første gode prototype var klar i 2007-08.
+3. **Spildesign:** Egne regler: hemmelig opstilling, terningekamp, to handlinger pr. tur og officerer med rangevner. To hære (mennesker og orker) med mange forskellige enheder.
+4. **Test og balance:** Tusindvis af simulerede kampe for at måle kamplængde, vinderstrategier og fastlåste kampe. Test med venner og familie; rangsystemet blev lavet om, efter 8 ikke-gamere havde prøvet spillet, og træningen blev forkortet.
+5. **Historiekampagner:** Fire kampagner: Thorin, Hidden Ranks, Arabells rejse fra korporal til general og Orkerne. Nye enheder ("forstærkninger") og kampagner frigives løbende efter lanceringen.
+6. **Firmaet Ejnar Games:** Enkeltmandsvirksomhed med CVR og momsregistrering. Internationalt D-U-N-S-nummer (tog flere uger), krævet af Apple og Google.
+7. **Varemærke og rettigheder:** SLAGMARKEN HIDDEN RANKS søgt og offentliggjort som EU-varemærke i oktober 2026. Grafik lavet med AI-billedværktøj efter Janniks styring; Arabell-kortet og forsyningsvognen tegnet af Jannik selv. Musikken er komponeret af Janniks kone med en underskrevet licens.
+8. **Online ranked med egen server:** Matchmaking, skakur (4 min + 3 sek. pr. tur) og rangering. Snydesikring: serveren slår terningerne og holder hærene skjulte. Chat og mulighed for at anmelde spillere; første live-kamp mellem to iPhones 27. oktober.
+9. **Udgivelse på iPhone og Android:** Apple godkendte spillet 5. november; udgivet i Norden 11. november og i hele verden på iPhone og Android 30. november, i over 170 lande.
+10. **Steam og fællesskab:** Pc-version med controller-understøttelse, udkommer på Steam 28. december 2026. Discord, YouTube, Instagram og TikTok til spillerne.
+
+[Hent pressearket (PDF)](assets/presse/presseark-fra-ide-til-udgivelse.pdf)
 
 ## Spillene
 
