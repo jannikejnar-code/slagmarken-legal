@@ -31,7 +31,7 @@ As a bored teenager in the early 90s, Jannik invented a strategy game using an o
 9. **Release on iPhone and Android:** Apple approved the game on 5 November; released in the Nordics on 11 November and worldwide on iPhone and Android on 30 November, in more than 170 countries.
 10. **Steam and community:** PC version with controller support, launching on Steam on 28 December 2026. Discord, YouTube, Instagram and TikTok for the players.
 
-[Download the press sheet (PDF, Danish)](assets/presse/presseark-fra-ide-til-udgivelse.pdf)
+[Download the press sheet (PDF, Danish)](assets/presse/presseark-fra-ide-til-udgivelse.pdf) · [Download the press kit with images (ZIP, approx. 40 MB)](assets/presse/slagmarken-pressekit.zip) – logo, app icon, banners, card art and screenshots in full resolution, free to use when covering the game.
 
 ![Slagmarken on PC](assets/presse/pc.jpg)
 
@@ -99,7 +99,7 @@ Som teenager i starten af 90'erne kedede Jannik sig, og så opfandt han et strat
 9. **Udgivelse på iPhone og Android:** Apple godkendte spillet 5. november; udgivet i Norden 11. november og i hele verden på iPhone og Android 30. november, i over 170 lande.
 10. **Steam og fællesskab:** Pc-version med controller-understøttelse, udkommer på Steam 28. december 2026. Discord, YouTube, Instagram og TikTok til spillerne.
 
-[Hent pressearket (PDF)](assets/presse/presseark-fra-ide-til-udgivelse.pdf)
+[Hent pressearket (PDF)](assets/presse/presseark-fra-ide-til-udgivelse.pdf) · [Hent pressekit med billeder (ZIP, ca. 40 MB)](assets/presse/slagmarken-pressekit.zip) – logo, app-ikon, bannere, kortkunst og skærmbilleder i fuld opløsning, som frit må bruges i omtale af spillet.
 
 ## Spillene
 
