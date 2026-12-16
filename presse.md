@@ -68,6 +68,11 @@ A party game for the table, set in a hand-drawn tavern. 2-4 players each use the
 - Price: Free to try several matches. One purchase unlocks the full game forever.
 - [App Store](https://apps.apple.com/app/id6831986651) · [Google Play](https://play.google.com/store/apps/details?id=dk.ejnargames.funnydrunk)
 
+## Posters with QR codes
+
+Printable A5 posters (in Danish) with QR codes for the App Store and Google Play:
+[Slagmarken](assets/skilte/skilt-slagmarken-A5-presse.pdf) · [Cowboy Duel](assets/skilte/skilt-cowboy-duel-A5-presse.pdf) · [Funny Drunk](assets/skilte/skilt-funny-drunk-A5-presse.pdf)
+
 ## Images and video
 
 Screenshots, logos and video clips are available on request: jannik@ejnargames.dk
@@ -108,3 +113,8 @@ Som teenager i starten af 90'erne kedede Jannik sig, og så opfandt han et strat
 3. **Funny Drunk: Party Minigames** – festspil til 2-4 spillere på hver sin telefon. iPhone og Android. Gratis at prøve flere spil, derefter ét køb.
 
 Links til butikkerne står i den engelske del ovenfor. Billeder, logoer og videoklip sendes gerne på mail: jannik@ejnargames.dk
+
+## Skilte med QR-koder
+
+A5-skilte til print med QR-koder til App Store og Google Play:
+[Slagmarken](assets/skilte/skilt-slagmarken-A5-presse.pdf) · [Cowboy Duel](assets/skilte/skilt-cowboy-duel-A5-presse.pdf) · [Funny Drunk](assets/skilte/skilt-funny-drunk-A5-presse.pdf)
