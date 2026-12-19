@@ -4,6 +4,14 @@ description: Press kit for Ejnar Games – Slagmarken, Cowboy Duel and Funny Dru
 ---
 # Press – Ejnar Games
 
+## Scan to play / Scan og spil
+
+<div class="qr">
+<div class="qr-game"><strong>Slagmarken: Hidden Ranks</strong><div class="qr-row"><div class="qr-cell"><a href="https://apps.apple.com/app/slagmarken-hidden-ranks/id6824529509"><img src="assets/qr/slagmarken-appstore.png" alt="QR App Store" width="130"></a><br>App Store</div><div class="qr-cell"><a href="https://play.google.com/store/apps/details?id=com.ejnargames.slagmarken"><img src="assets/qr/slagmarken-googleplay.png" alt="QR Google Play" width="130"></a><br>Google Play</div><div class="qr-cell"><a href="https://store.steampowered.com/app/5799360"><img src="assets/qr/slagmarken-steam.png" alt="QR Steam (PC)" width="130"></a><br>Steam (PC)</div></div></div>
+<div class="qr-game"><strong>Cowboy Duel: Six Trials</strong><div class="qr-row"><div class="qr-cell"><a href="https://apps.apple.com/app/cowboy-duel-six-trials/id6826878365"><img src="assets/qr/cowboy-duel-appstore.png" alt="QR App Store" width="130"></a><br>App Store</div><div class="qr-cell"><a href="https://play.google.com/store/apps/details?id=com.ejnargames.cowboyduel"><img src="assets/qr/cowboy-duel-googleplay.png" alt="QR Google Play" width="130"></a><br>Google Play</div></div></div>
+<div class="qr-game"><strong>Funny Drunk: Party Minigames</strong><div class="qr-row"><div class="qr-cell"><a href="https://apps.apple.com/app/id6831986651"><img src="assets/qr/funny-drunk-appstore.png" alt="QR App Store" width="130"></a><br>App Store</div><div class="qr-cell"><a href="https://play.google.com/store/apps/details?id=dk.ejnargames.funnydrunk"><img src="assets/qr/funny-drunk-googleplay.png" alt="QR Google Play" width="130"></a><br>Google Play</div></div></div>
+</div>
+
 [Dansk version længere nede](#presse--ejnar-games-dansk)
 
 Ejnar Games is a one-person game studio from Yding, Denmark, founded in 2026 by Jannik Ejnar Jakobsen, a 47-year-old engineer who makes games alongside a full-time job. The studio makes short, social games to play with friends and family.
